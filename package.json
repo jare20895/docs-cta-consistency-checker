@@ -1,0 +1,26 @@
+{
+  "name": "docs-cta-consistency-checker",
+  "version": "0.1.0",
+  "description": "Check Markdown and MDX documentation CTAs against approved wording and destination rules.",
+  "type": "module",
+  "bin": {
+    "docs-cta-check": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "check": "npm run build && npm test"
+  },
+  "keywords": [
+    "docs",
+    "cta",
+    "markdown",
+    "mdx",
+    "ci"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
