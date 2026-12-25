@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "id": "start-building",
+      "text": "Start building",
+      "url": "/docs/get-started",
+      "deprecatedText": ["Get started", "Try it now"],
+      "allowedUrls": ["/docs/get-started?ref=docs"]
+    },
+    {
+      "id": "contact-sales",
+      "text": "Contact sales",
+      "url": "https://example.com/contact",
+      "deprecatedText": ["Talk to us"]
+    }
+  ],
+  "urlAllowlist": ["https://example.com/docs/*"]
+}

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: docs-cta-consistency-checker
+abstract: "Ensure documentation pages use approved CTA language and destination links."
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/docs-cta-consistency-checker
